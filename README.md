@@ -1,23 +1,36 @@
-# 🚨 Trouble Shooting: Git & Next.js 에러 해결 기록
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## 1. Git Push 권한 에러 (Repository not found)
-* **문제 상황:** `git push -u origin main` 실행 시 저장소를 찾을 수 없다는 에러 발생. 깃허브 주소를 입력할 때 대괄호(`[]`)가 포함된 잘못된 주소로 연결되었음.
-* **해결 방법:** 기존 원격 저장소 연결을 끊고 올바른 주소로 재연결하여 해결함.
-  ```bash
-  git remote remove origin
-  git remote add origin [https://github.com/Leovevo/question-log.git](https://github.com/Leovevo/question-log.git)
-  git push -u origin main
+## Getting Started
 
-  # 🚨 Trouble Shooting: Git & Next.js 실습 에러 해결 기록
+First, run the development server:
 
-## 1. Git 명령어 인식 불가 에러
-* **에러 메시지:** `git : 'git' 용어가 cmdlet, 함수, 스크립트 파일 또는 실행할 수 있는 프로그램 이름으로 인식되지 않습니다.`
-* **원인:** Git 프로그램이 설치되지 않았거나, 설치 후 터미널이 환경 변수를 새로고침하지 못해 발생.
-* **해결 방법:** VS Code를 완전히 종료한 후 재실행하고 새 터미널을 열어 해결 (`git --version`으로 정상 인식 확인).
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-## 2. Git 저장소 미생성 에러
-* **에러 메시지:** `fatal: not a git repository (or any of the parent directories): .git`
-* **원인:** 해당 폴더에 로컬 저장소를 생성하는 초기화 명령어를 실행하지 않아 타임머신(.git)이 켜지지 않음.
-* **해결 방법:** 아래 명령어로 Git 저장소를 초기화.
-  ```bash
-## 
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
